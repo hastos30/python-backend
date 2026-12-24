@@ -5,7 +5,7 @@ quantity = 3
 delivery = 90
 friends = 4
 
-price_for_one_friend = ((book_price * quantity) + 90) / 4
+price_for_one_friend = ((book_price * quantity) + delivery) / friends
 
 print("Price for one friend:", price_for_one_friend)
 
@@ -14,13 +14,13 @@ print("Price for one friend:", price_for_one_friend)
 price_in_cents = 1999
 quantity = 3
 
-price_all_books = price_in_cents * quantity
+total_in_cents = price_in_cents * quantity
 
-print(price_all_books // 100, price_all_books % 100)
+print(total_in_cents // 100, total_in_cents % 100)
 
 # Task 3
 
-books = 21
+books = 19
 page_size = 10
 
 pages = (books + page_size - 1) // page_size
