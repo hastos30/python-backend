@@ -24,10 +24,12 @@ print(user_name)
 
 raw_code = "  AB12-CD34 "
 
-code = raw_code.strip().lower().replace("-", "")
-
-part1 = code[:int(len(code)/2)]
-part2 = code[int(len(code)/2):]
+code = raw_code.strip().lower()
+code = code.replace(" ", "")
+code = code.replace("-", "")
+middle =len(code)//2
+part1 = code[:middle]
+part2 = code[middle:]
 
 print(part1)
 print(part2)
