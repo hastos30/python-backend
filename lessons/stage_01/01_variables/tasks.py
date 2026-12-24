@@ -1,5 +1,5 @@
 # Task 1
-title = 1984
+title = "1984"
 pages = 328
 weight = 0.35
 
