@@ -1,14 +1,14 @@
-titel = "Dune"
+title = "Dune"
 price = 19.9
 quantity = 3
 
-print("Book: " + titel + ", total: " + str(price * quantity))
+print("Book: " + title + ", total: " + str(price * quantity))
 
-print(f"Book: {titel}, total: {price * quantity}")
+print(f"Book: {title}, total: {price * quantity}")
 
 print("Book: {title}")
 
-print(f"{titel.lower()} has {len(titel)} letters")
+print(f"{title.lower()} has {len(title)} letters")
 
 message = f"Price: {price}"
 price = 25

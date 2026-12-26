@@ -17,7 +17,7 @@ price = 4.5
 quantity = 3
 
 price_text = f"{price:.2f}"
-# вместо price_text -> использовал price * quantity
+# price_text is a string, so * repeats it instead of multiplying
 total = price * quantity
 
 print(f"Price: {price_text}")
